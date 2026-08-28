@@ -254,14 +254,13 @@ A modern task management application for creating, organizing and tracking tasks
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chetan472&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
 
 </div>
-
 ---
 
 # 🔥 Contribution Streak
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Chetan472&theme=tokyonight&hide_border=true&border_radius=10"/>
+<img src="https://streak-stats.demolab.com?user=Chetan472&theme=tokyonight&hide_border=true&border_radius=10" />
 
 </div>
 
@@ -271,17 +270,16 @@ A modern task management application for creating, organizing and tracking tasks
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Chetan472/Chetan472/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
+<img src="https://raw.githubusercontent.com/Chetan472/Chetan472/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
 
 </div>
-
 ---
 
 # 🏆 GitHub Achievements
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Chetan472&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10"/>
+<img src="https://github-profile-trophy.vercel.app/?username=Chetan472&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10" />
 
 </div>
 
