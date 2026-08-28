@@ -1,62 +1,53 @@
  # 👋 Hi, I'm Chetan Teli
 
 <h3 align="center">
-🚀 Aspiring Full Stack Developer | ☕ Java Developer | 🤖 AI/ML Enthusiast
+🚀 Aspiring Java Full Stack Developer | 🐍 Python Full Stack Developer
 </h3>
 
 <p align="center">
-  <a href="https://github.com/Chetan472">
-    <img src="https://komarev.com/ghpvc/?username=Chetan472&label=Profile%20Views&color=0e75b6&style=flat" />
-  </a>
+💻 Building modern, responsive and scalable web applications
 </p>
 
 ---
 
-## 🧑‍💻 About Me
+## 👨‍💻 About Me
 
-🎓 Computer Science student passionate about **software development, problem solving, and AI/ML**.
+🎓 Computer Science student passionate about **Full Stack Web Development** and software engineering.
 
-* 🌱 Currently learning **React.js, Node.js & Spring Boot**
-* ☕ Strong foundation in **Java**
-* 💻 Building **Full Stack Web Applications**
-* 🤖 Exploring **Artificial Intelligence & Machine Learning**
-* 🧠 Practicing **Data Structures & Algorithms**
-* 🗄️ Working with **SQL & NoSQL databases**
-* 🚀 Interested in building real-world, scalable applications
-* 🎯 **Goal:** Become a Software Engineer at a top product-based company
-
----
-
-## ⚡ My Current Focus
-
-```text
-Frontend        ███████████████░░░  80%
-Backend         ████████████░░░░░░  65%
-Java            ████████████████░░  85%
-DSA             ████████████░░░░░░  65%
-AI / ML         ██████████░░░░░░░░  55%
-```
+* ☕ Developing backend applications with **Java & Spring Boot**
+* 🐍 Building backend applications with **Python**
+* ⚛️ Creating modern user interfaces with **React.js**
+* 🌐 Developing **REST APIs** and full-stack applications
+* 🗄️ Working with **MySQL & MongoDB**
+* 🧠 Strengthening my **Data Structures & Algorithms** skills
+* 🔧 Using **Git & GitHub** for version control
+* 🚀 Building real-world projects to improve my development skills
+* 🎯 Goal: Become a **Professional Full Stack Developer**
 
 ---
 
-## 🛠️ Tech Stack
+# 🛠️ Tech Stack
 
-### 💻 Languages
+### ☕ Java Full Stack
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,python,javascript,sql" />
+<img src="https://skillicons.dev/icons?i=java,spring,mysql,react" />
 </p>
+
+**Java • Spring Boot • Spring MVC • REST API • MySQL • React.js**
+
+### 🐍 Python Full Stack
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,django,flask,mongodb,react" />
+</p>
+
+**Python • Django • Flask • REST API • MongoDB • React.js**
 
 ### 🎨 Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap" />
-</p>
-
-### ⚙️ Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,spring" />
+<img src="https://skillicons.dev/icons?i=html,css,javascript,react,bootstrap" />
 </p>
 
 ### 🗄️ Database
@@ -68,7 +59,7 @@ AI / ML         ██████████░░░░░░░░  55%
 ### 🔧 Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,netlify" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
 </p>
 
 ---
@@ -77,105 +68,54 @@ AI / ML         ██████████░░░░░░░░  55%
 
 ## 📚 Online Bookstore
 
-🛒 Full-stack e-commerce application for managing books, users and orders.
+A full-stack web application for managing books, users and orders.
 
-**Features:**
-
-* 👤 User management
-* 📚 Book catalog
-* 🛒 Shopping cart
-* 📦 Order management
-* 🔐 Authentication
-* 💳 E-commerce workflow
-
-**Tech:** `Java` `HTML` `CSS` `JavaScript` `SQL`
+**Tech:** `Java` `Spring Boot` `React.js` `MySQL`
 
 ---
 
 ## 🚗 Vehicle Fuel Economy Analysis
 
-🤖 Machine Learning project focused on analyzing and predicting vehicle fuel economy.
+A Python-based data analysis project focused on analyzing vehicle fuel economy.
 
-**Features:**
-
-* 📊 Data preprocessing
-* 🔎 Exploratory Data Analysis
-* 📈 Data visualization
-* 🤖 Machine Learning prediction
-* 📉 Model evaluation
-
-**Tech:** `Python` `Pandas` `NumPy` `Matplotlib` `Scikit-learn`
+**Tech:** `Python` `Pandas` `NumPy` `Matplotlib`
 
 ---
 
-## 🤖 AI-Based Web Applications
+## 📋 TaskMan
 
-Building web applications that combine **modern web development with AI/ML capabilities**.
+A task management web application designed to create, manage and track tasks.
 
-**Focus Areas:**
-
-`Machine Learning` • `Data Analysis` • `AI Integration` • `Web Applications`
-
----
-
-# 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Chetan472&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chetan472&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
-</p>
-
----
-
-## 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Chetan472&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 🐍 My Contribution Journey
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Chetan472/Chetan472/output/github-contribution-grid-snake.svg" />
-</p>
+**Tech:** `React.js` `JavaScript` `HTML` `CSS`
 
 ---
 
 # 🧠 DSA Journey
 
-Currently practicing:
+Currently strengthening my problem-solving skills with:
 
-```text
-Arrays
-   ↓
-Strings
-   ↓
-Sliding Window
-   ↓
-Two Pointers
-   ↓
-Hashing
-   ↓
-Stack & Queue
-   ↓
-Linked List
-   ↓
-Binary Search
-   ↓
-Trees
-   ↓
-Graphs
-   ↓
-Dynamic Programming
-```
-
-💪 **Consistency > Motivation**
+`Arrays` → `Strings` → `Hashing` → `Two Pointers` → `Sliding Window` → `Stack` → `Queue` → `Linked List` → `Binary Search` → `Trees` → `Graphs` → `Dynamic Programming`
 
 ---
 
-# 🌐 Let's Connect
+# 📊 GitHub Stats
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=Chetan472&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chetan472&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
+</p>
+
+---
+
+# 🔥 GitHub Streak
+
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=Chetan472&theme=tokyonight&hide_border=true"/>
+</p>
+
+---
+
+# 🌐 Connect With Me
 
 <p align="center">
 
@@ -195,20 +135,28 @@ Dynamic Programming
 
 ---
 
-# 💬 Developer Quote
+## 💡 Developer Mindset
 
-> **"Consistency beats talent when talent doesn't work hard."**
+```text
+Learn 📚
+   ↓
+Practice 🧠
+   ↓
+Build 🚀
+   ↓
+Debug 🐛
+   ↓
+Improve 📈
+   ↓
+Repeat 🔄
+```
 
 ---
 
 <p align="center">
 
-### ⭐ Thanks for visiting my profile!
+⭐ Thanks for visiting my profile!
 
-**If you like my projects, consider giving them a ⭐**
+### 💻 Code. Build. Learn. Repeat. 🚀
 
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
 </p>
