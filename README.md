@@ -255,14 +255,6 @@ A modern task management application for creating, organizing and tracking tasks
 
 ---
 
-# 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Chetan472/Chetan472/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
-
-</div>
----
 
 
 # 🌱 My Developer Journey
