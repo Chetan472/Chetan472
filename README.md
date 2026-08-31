@@ -245,17 +245,6 @@ A modern task management application for creating, organizing and tracking tasks
 
 ---
 
-# 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Chetan472&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chetan472&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
-
-</div>
----
-
 # 🔥 Contribution Streak
 
 <div align="center">
@@ -275,15 +264,6 @@ A modern task management application for creating, organizing and tracking tasks
 </div>
 ---
 
-# 🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Chetan472&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10" />
-
-</div>
-
----
 
 # 🌱 My Developer Journey
 
